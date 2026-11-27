@@ -213,13 +213,10 @@ figcaption span { display: block; font-weight: 400; }
 }
 
 @media (orientation: landscape) and (any-pointer: coarse) {
-  .showcase-copy {
+  main p:not(.label, .count, .hero-note, .field-note, .siri-requirement) {
+    font-size: clamp(1.375rem, 2.75vw, 1.5rem);
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
-  }
-
-  .showcase-copy .section-intro {
-    font-size: clamp(1.25rem, 2.75vw, 1.5rem);
   }
 
   .siri-command {
@@ -227,8 +224,7 @@ figcaption span { display: block; font-weight: 400; }
     white-space: nowrap;
   }
 
-  .siri-command,
-  .support .contact-details a {
+  main p:not(.label, .count, .hero-note, .field-note, .siri-requirement) :is(a, strong, em, .siri-command) {
     font-size: inherit;
     line-height: inherit;
   }
