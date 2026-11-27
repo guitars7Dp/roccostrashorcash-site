@@ -229,6 +229,16 @@ figcaption span { display: block; font-weight: 400; }
     line-height: inherit;
   }
 
+  .support .contact-details a[href^="mailto:"] {
+    display: inline-block;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    font-size: inherit;
+    line-height: inherit;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
   .showcase .phones {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
