@@ -211,3 +211,58 @@ figcaption span { display: block; font-weight: 400; }
     min-height: calc(100svh - (.875rem * 1.55 + 2.3rem + 1px));
   }
 }
+
+@media (orientation: landscape) and (any-pointer: coarse) {
+  .siri-instructions,
+  .support .contact-details {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  .siri-command,
+  .support .contact-details a {
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  .showcase .phones {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .showcase .settings-preview {
+    grid-column: auto;
+    width: auto;
+    justify-self: stretch;
+  }
+}
+
+@media (orientation: landscape) and (any-pointer: coarse) and (width < 52rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 37%);
+    gap: 1rem;
+  }
+
+  .hero-copy {
+    text-align: start;
+  }
+
+  .hero-copy .lead {
+    margin-inline: 0;
+    text-wrap: wrap;
+  }
+}
+
+@media (orientation: landscape) and (any-pointer: coarse) and (height < 32rem) {
+  .hero-art {
+    width: min(100%, 17rem, 65svh);
+  }
+
+  .showcase .phones {
+    max-width: 49rem;
+    gap: clamp(.65rem, 2vw, 1rem);
+  }
+
+  .showcase figcaption {
+    overflow-wrap: anywhere;
+  }
+}
