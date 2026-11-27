@@ -81,6 +81,8 @@ h3 { font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.2; }
 .section-pad { padding-block: clamp(3rem, 7vw, 5.6rem); }
 .section-intro { color: var(--muted); font-size: clamp(1rem, 2.4vw, 1.18rem); max-width: 39rem; margin: 1rem 0 0; }
 .dark .section-intro { color: #ded8c9; }
+.siri-note-marker { position: relative; top: -.4em; vertical-align: baseline; font-size: .75em; line-height: 0; }
+.siri-command { display: inline-block; max-width: 100%; }
 .siri-requirement { color: var(--muted); font-size: .9375rem; margin: 1rem 0 0; }
 .commitments { display: grid; gap: .85rem; margin-top: 1.7rem; }
 .commitments article { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--deep-green); padding: clamp(1.1rem, 3vw, 2rem); border-radius: .45rem; }
