@@ -61,8 +61,9 @@ h1 em { color: var(--gold); margin-inline-end: .04em; }
 h2 { font-size: clamp(2.25rem, 5.7vw, 4rem); line-height: 1.1; letter-spacing: -.018em; }
 h3 { font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.2; }
 .lead { max-width: 29rem; font-size: clamp(1.05rem, 2.5vw, 1.25rem); color: #ded8c9; margin: 1.25rem 0 1.7rem; }
-.hero-benefit { color: #f4f1ea; font-weight: 600; margin-bottom: .65rem; text-wrap: balance; }
-.hero-benefit + .lead { margin-top: 0; }
+.hero-copy .lead { text-wrap: balance; }
+.hero-copy .lead:has(+ .hero-benefit) { margin-bottom: .85rem; }
+.hero-copy .hero-benefit { margin-top: 0; }
 .button { display: inline-flex; min-height: 3rem; align-items: center; justify-content: center; padding: .7rem 1.25rem; background: var(--cash); color: #102317; font-weight: 600; text-decoration: none; border-radius: .35rem; }
 .button:hover { background: #7de79d; }
 .hero-note { color: #d5cbb1; font-size: .875rem; margin: .8rem 0 0; }
