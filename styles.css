@@ -179,7 +179,7 @@ figcaption span { display: block; font-weight: 400; }
   .signup-card { padding: 1.65rem; }
 }
 
-.hero-copy .lead em { color: var(--gold); }
+.hero-copy .lead em { color: inherit; }
 
 @media (min-width: 56rem) and (min-height: 37.5rem) {
   .showcase-grid {
