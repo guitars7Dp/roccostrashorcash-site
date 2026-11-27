@@ -213,6 +213,20 @@ figcaption span { display: block; font-weight: 400; }
 }
 
 @media (orientation: landscape) and (any-pointer: coarse) {
+  .showcase-copy .section-intro,
+  .support section > p {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  .showcase-copy .section-intro {
+    font-size: clamp(1.25rem, 2.7vw, 1.45rem);
+  }
+
+  .support section > p {
+    font-size: clamp(1.125rem, 2.5vw, 1.35rem);
+  }
+
   .siri-command {
     display: inline;
     white-space: nowrap;
