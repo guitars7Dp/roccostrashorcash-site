@@ -89,6 +89,9 @@ h3 { font-size: clamp(1.45rem, 3vw, 1.85rem); line-height: 1.2; }
 .commitments article + article .count { color: #775614; }
 .showcase { background: #ece7d8; border-block: 1px solid var(--line); }
 .showcase-grid, .signup-grid { display: grid; gap: 1.8rem; }
+.showcase-copy { container-type: inline-size; }
+.showcase-copy h2 { font-size: clamp(2rem, 10.8cqi, 3.5rem); }
+.showcase-copy h2 span { display: block; text-wrap: balance; }
 .signup-grid { align-items: center; }
 .phones { display: grid; gap: 1.5rem; width: 100%; max-width: 49rem; margin-inline: auto; }
 .settings-preview .phone img { margin-block: 0; }
@@ -128,6 +131,9 @@ figcaption span { display: block; font-weight: 400; }
   .hero-copy { text-align: center; }
   .hero-copy .lead { margin-inline: auto; }
 }
+@media (width < 56rem) {
+  .showcase-copy h2 { font-size: clamp(2rem, 10.8cqi, 2.6rem); }
+}
 @media (width < 36rem) {
   .showcase .phones { max-width: 24rem; }
 }
@@ -140,6 +146,11 @@ figcaption span { display: block; font-weight: 400; }
 }
 @media (min-width: 47rem) {
   .showcase .phones { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .settings-preview .phone img {
+    /* Match the visible height of the already cropped offer and verdict images. */
+    aspect-ratio: 1 / 1.934;
+    object-fit: contain;
+  }
 }
 @media (min-width: 52rem) {
   .wrap { width: min(100% - 5rem, 70rem); }
@@ -158,8 +169,6 @@ figcaption span { display: block; font-weight: 400; }
     gap: clamp(1.5rem, 4vw, 3.5rem);
     padding-block: 1.5rem;
   }
-
-  .showcase h2 { font-size: clamp(2.25rem, 3.7vw, 3.5rem); }
 
   .showcase .phones {
     width: min(54vw, 46rem, calc((100svh - 9.5rem) * 1.5));
