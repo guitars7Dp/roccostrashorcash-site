@@ -213,10 +213,9 @@ figcaption span { display: block; font-weight: 400; }
 }
 
 @media (orientation: landscape) and (any-pointer: coarse) {
-  .siri-instructions,
-  .support .contact-details {
-    -webkit-text-size-adjust: 100%;
-    text-size-adjust: 100%;
+  .siri-command {
+    display: inline;
+    white-space: nowrap;
   }
 
   .siri-command,
