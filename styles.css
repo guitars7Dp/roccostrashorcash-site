@@ -35,6 +35,13 @@
   --mono: "Space Mono", monospace;
 }
 *, *::before, *::after { box-sizing: border-box; }
+html {
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+  touch-action: pan-y pinch-zoom;
+}
+body { overflow-x: clip; }
+
 body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.55 "IBM Plex Sans", system-ui, sans-serif; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; text-underline-offset: .22em; }
