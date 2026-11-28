@@ -250,7 +250,8 @@ figcaption span { display: block; font-weight: 400; }
   }
 }
 
-@media (orientation: landscape) and (any-pointer: coarse) and (width < 52rem) {
+@media (orientation: landscape) and (any-pointer: coarse) and (width < 52rem),
+       (orientation: portrait) and (any-pointer: coarse) and (45rem <= width < 52rem) {
   .hero {
     grid-template-columns: minmax(0, 1fr) minmax(0, 37%);
     gap: 1rem;
